@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 190" role="img" aria-labelledby="title desc">
+<title id="title">Regenerative reward timeline</title><desc id="desc">Alternating productive and idle periods; a horizon inside a productive period truncates its reward.</desc>
+<rect width="740" height="190" rx="18" fill="#eef3f7"/>
+<g font-family="sans-serif" font-size="19" fill="#142737"><text x="40" y="36">A cycle ends only after the nonproductive interval</text>
+<path d="M45 127H700" stroke="#2d465e" stroke-width="2"/>
+<rect x="50" y="74" width="120" height="50" rx="5" fill="#176b70"/><rect x="170" y="74" width="160" height="50" rx="5" fill="#d1dae2"/><rect x="330" y="74" width="165" height="50" rx="5" fill="#176b70"/><rect x="495" y="74" width="135" height="50" rx="5" fill="#d1dae2"/>
+<text x="62" y="105" fill="#fff">Productive</text><text x="212" y="105">Idle</text><text x="343" y="105" fill="#fff">Productive</text><text x="542" y="105">Idle</text>
+<path d="M440 60V140" stroke="#bc4425" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="50" y="158">Start</text><text x="262" y="158">Regenerate</text><text x="446" y="164" fill="#962e16">Horizon</text></g></svg>

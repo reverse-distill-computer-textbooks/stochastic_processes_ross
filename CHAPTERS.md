@@ -1,0 +1,15 @@
+# Chapter index
+
+- [Stochastic Processes study guide](README.md)
+- [01. A toolkit for uncertainty](ch01.md)
+- [02. Arrival streams and random batches](ch02.md)
+- [03. Repeating intervals and fresh starts](ch03.md)
+- [04. State-to-state evolution](ch04.md)
+- [05. State changes on a continuous clock](ch05.md)
+- [06. Fair-value processes and concentration](ch06.md)
+- [07. Walking with random increments](ch07.md)
+- [08. Diffusion models and continuous paths](ch08.md)
+- [09. Comparing entire random outcomes](ch09.md)
+- [10. Rare-count approximations](ch10.md)
+- [Runnable examples](examples.md)
+- [Sources and edition checks](REFERENCES.md)

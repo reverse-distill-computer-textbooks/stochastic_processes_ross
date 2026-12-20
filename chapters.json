@@ -1,0 +1,67 @@
+[
+  {
+    "file": "README.md",
+    "title": "Stochastic Processes study guide",
+    "part": "Overview"
+  },
+  {
+    "file": "ch01.md",
+    "title": "01. A toolkit for uncertainty",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch02.md",
+    "title": "02. Arrival streams and random batches",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch03.md",
+    "title": "03. Repeating intervals and fresh starts",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch04.md",
+    "title": "04. State-to-state evolution",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch05.md",
+    "title": "05. State changes on a continuous clock",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch06.md",
+    "title": "06. Fair-value processes and concentration",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch07.md",
+    "title": "07. Walking with random increments",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch08.md",
+    "title": "08. Diffusion models and continuous paths",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch09.md",
+    "title": "09. Comparing entire random outcomes",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch10.md",
+    "title": "10. Rare-count approximations",
+    "part": "Chapters"
+  },
+  {
+    "file": "examples.md",
+    "title": "Runnable examples",
+    "part": "Companion"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "Sources and edition checks",
+    "part": "Companion"
+  }
+]
